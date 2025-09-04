@@ -1,0 +1,56 @@
+#EXTM3U
+
+# ======== 央视 CCTV ========
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1" group-title="央视", CCTV-1 综合
+https://iptv-org.github.io/iptv/channels/cn-cctv1.m3u8
+
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2" group-title="央视", CCTV-2 财经
+https://iptv-org.github.io/iptv/channels/cn-cctv2.m3u8
+
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV-4" group-title="央视", CCTV-4 中文国际
+https://iptv-org.github.io/iptv/channels/cn-cctv4.m3u8
+
+#EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5" group-title="央视", CCTV-5 体育
+https://iptv-org.github.io/iptv/channels/cn-cctv5.m3u8
+
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6" group-title="央视", CCTV-6 电影
+https://iptv-org.github.io/iptv/channels/cn-cctv6.m3u8
+
+#EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8" group-title="央视", CCTV-8 电视剧
+https://iptv-org.github.io/iptv/channels/cn-cctv8.m3u8
+
+#EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV-9" group-title="央视", CCTV-9 纪录
+https://iptv-org.github.io/iptv/channels/cn-cctv9.m3u8
+
+#EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV-13" group-title="央视", CCTV-13 新闻
+https://iptv-org.github.io/iptv/channels/cn-cctv13.m3u8
+
+# ======== 香港 ========
+#EXTINF:-1 tvg-id="TVBJade" tvg-name="TVB Jade" group-title="香港", TVB 翡翠台
+https://iptv-org.github.io/iptv/channels/hk-tvbjade.m3u8
+
+#EXTINF:-1 tvg-id="TVBNews" tvg-name="TVB News" group-title="香港", TVB 新闻台
+https://iptv-org.github.io/iptv/channels/hk-tvbnews.m3u8
+
+#EXTINF:-1 tvg-id="RTHK31" tvg-name="RTHK31" group-title="香港", RTHK31
+https://iptv-org.github.io/iptv/channels/hk-rthk31.m3u8
+
+#EXTINF:-1 tvg-id="RTHK32" tvg-name="RTHK32" group-title="香港", RTHK32
+https://iptv-org.github.io/iptv/channels/hk-rthk32.m3u8
+
+# ======== 台湾 ========
+#EXTINF:-1 tvg-id="TVBSAsia" tvg-name="TVBS Asia" group-title="台湾", TVBS 亚洲台
+https://iptv-org.github.io/iptv/channels/tw-tvbsasia.m3u8
+
+#EXTINF:-1 tvg-id="TVBSNews" tvg-name="TVBS News" group-title="台湾", TVBS 新闻台
+https://iptv-org.github.io/iptv/channels/tw-tvbsnews.m3u8
+
+#EXTINF:-1 tvg-id="SETNews" tvg-name="SET News" group-title="台湾", 三立新闻台
+https://iptv-org.github.io/iptv/channels/tw-setnews.m3u8
+
+#EXTINF:-1 tvg-id="FTV" tvg-name="FTV" group-title="台湾", 民视综合
+https://iptv-org.github.io/iptv/channels/tw-ftv.m3u8
+
+# ======== 澳门 ========
+#EXTINF:-1 tvg-id="MacauLotus" tvg-name="Macau Lotus TV" group-title="澳门", 澳门莲花卫视
+https://iptv-org.github.io/iptv/channels/mo-lotustv.m3u8
